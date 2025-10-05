@@ -1,5 +1,4 @@
-import { View, type ViewProps } from 'react-native';
-
+import { View, type ViewProps, StyleSheet } from 'react-native';
 import { useThemeColor } from '@/hooks/use-theme-color';
 
 export type ThemedViewProps = ViewProps & {
